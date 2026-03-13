@@ -1,0 +1,4 @@
+sku,nombre,categoria,unidad,costo,precio,stock,stock_min
+WHEY-1LB,Proteina Whey 1Lb,Suplementos,unidad,55000,85000,10,3
+GAT-500,Gatorade Azul 500ml,Nevera,unidad,2500,4500,24,6
+CAM-M,Camiseta Entreno CR10 M,Ropa,unidad,25000,45000,5,2
